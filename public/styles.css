@@ -201,3 +201,7 @@ section { padding: 88px 0; }
 .message-form button { margin-top: 18px; align-self: flex-start; border: 0; cursor: pointer; font-family: inherit; }
 .message-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 @media (max-width: 480px) { .message-form { padding: 20px; } }
+.form-status { margin: 12px 0 0; font-weight: 700; }
+.form-status.ok { color: #1f7a45; }
+.form-status.err { color: #b3261e; }
+.message-form button:disabled { opacity: .7; cursor: wait; }
