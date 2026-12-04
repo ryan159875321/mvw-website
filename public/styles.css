@@ -183,3 +183,21 @@ section { padding: 88px 0; }
 .kit-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px 32px; }
 .kit-list li { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 700; color: var(--navy); padding: 10px 0; border-bottom: 1px solid var(--line); }
 .kit-list li::before { content: "✓"; color: var(--blue); font-weight: 700; }
+
+/* Contact actions and message form */
+.contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.btn-action { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; font-weight: 700; font-size: 15px; text-decoration: none; border: 1px solid var(--line); color: var(--navy); background: #fff; }
+.btn-action:hover { border-color: var(--blue); color: var(--blue); }
+.btn-whatsapp { background: #1f8f4e; border-color: #1f8f4e; color: #fff; }
+.btn-whatsapp:hover { background: #18733f; border-color: #18733f; color: #fff; }
+.btn-email { background: var(--blue); border-color: var(--blue); color: #fff; }
+.btn-email:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+.message-section { background: var(--soft); }
+.message-section .split p { color: var(--muted); font-size: 17px; }
+.message-form { display: flex; flex-direction: column; gap: 6px; background: #fff; border: 1px solid var(--line); padding: 32px; }
+.message-form label { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); margin-top: 10px; }
+.message-form input, .message-form textarea { font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid var(--line); background: #fff; color: var(--ink); width: 100%; }
+.message-form input:focus, .message-form textarea:focus { outline: 2px solid var(--blue); outline-offset: 0; border-color: var(--blue); }
+.message-form button { margin-top: 18px; align-self: flex-start; border: 0; cursor: pointer; font-family: inherit; }
+.message-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+@media (max-width: 480px) { .message-form { padding: 20px; } }
